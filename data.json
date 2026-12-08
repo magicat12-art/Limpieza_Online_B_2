@@ -5,7 +5,7 @@
   "cuota": 132,
   "inicio": "2026-08",
   "mostrarNombres": false,
-  "actualizado": "2026-12-01"
+  "actualizado": "2026-11-28"
  },
  "deptos": [
   {
@@ -393,6 +393,12 @@
    "fecha": "2026-11-30",
    "monto": 500,
    "nota": "Pago transf. 500 30 nov26"
+  },
+  {
+   "id": "pmxetoahr",
+   "fecha": "2026-12-08",
+   "monto": 500,
+   "nota": "Pago transf. 500 8dic26"
   }
  ]
 }
